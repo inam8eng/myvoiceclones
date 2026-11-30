@@ -79,6 +79,11 @@
 - [GTA 6 YouTube upload checklist: 8 things to check before you post your first video](https://myvoiceclones.com/articles/gta-6-launch-day-upload-checklist/)
 - [How to install Chatterbox TTS on Windows: the steps, the graphics card fix, and what changed after it was retired](https://myvoiceclones.com/articles/install-chatterbox-tts-windows/)
 - [KVoiceWalk: can it clone your voice for Kokoro TTS? What it does, how long it takes, and how to run it on Windows](https://myvoiceclones.com/articles/kvoicewalk-kokoro-voice-cloning/)
+- [How to install VibeVoice on Windows: which copy to download, the graphics card fix, and how to add your own voice](https://myvoiceclones.com/articles/install-vibevoice-windows/)
+- [Chatterbox Turbo: the free voice cloner that can laugh and sigh, what it drops from the original, and how to run it](https://myvoiceclones.com/articles/chatterbox-turbo-voice-cloning/)
+- [How to install IndexTTS2 on Windows: the uv steps, the DeepSpeed skip, and what a small graphics card switches off](https://myvoiceclones.com/articles/install-indextts2-windows/)
+- [How to install F5-TTS on Windows: PyTorch first, then FFmpeg, and where the 1.35 GB model lands](https://myvoiceclones.com/articles/install-f5-tts-windows/)
+- [Audiobook distribution with your own voice clone: which stores take it, and what each one asks you to mark](https://myvoiceclones.com/articles/audiobook-distribution-your-own-voice-clone/)
 
 ## Who made it
 Inam Ul Haq. Automation and data engineer, and a transmission planning engineer by trade. He builds
