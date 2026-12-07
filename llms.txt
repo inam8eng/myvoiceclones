@@ -84,6 +84,11 @@
 - [How to install IndexTTS2 on Windows: the uv steps, the DeepSpeed skip, and what a small graphics card switches off](https://myvoiceclones.com/articles/install-indextts2-windows/)
 - [How to install F5-TTS on Windows: PyTorch first, then FFmpeg, and where the 1.35 GB model lands](https://myvoiceclones.com/articles/install-f5-tts-windows/)
 - [Audiobook distribution with your own voice clone: which stores take it, and what each one asks you to mark](https://myvoiceclones.com/articles/audiobook-distribution-your-own-voice-clone/)
+- [Kokoro TTS voices: all 54 voices, which ones sound best, and how to mix your own](https://myvoiceclones.com/articles/kokoro-tts-voices/)
+- [Dia TTS voice cloning: how Dia and Dia2 copy a voice, and where they fall short](https://myvoiceclones.com/articles/dia-tts-voice-cloning/)
+- [Orpheus TTS voice cloning: what the zero-shot clone really does, and when you have to fine tune](https://myvoiceclones.com/articles/orpheus-tts-voice-cloning/)
+- [MegaTTS 3 voice cloning: why you need a .npy file, and what that means for your own voice](https://myvoiceclones.com/articles/megatts3-voice-cloning/)
+- [NeuTTS Air voice cloning: a voice from 3 seconds on a normal CPU, and its 30 second limit](https://myvoiceclones.com/articles/neutts-air-voice-cloning/)
 
 ## Who made it
 Inam Ul Haq. Automation and data engineer, and a transmission planning engineer by trade. He builds
