@@ -89,6 +89,7 @@
 - [Orpheus TTS voice cloning: what the zero-shot clone really does, and when you have to fine tune](https://myvoiceclones.com/articles/orpheus-tts-voice-cloning/)
 - [MegaTTS 3 voice cloning: why you need a .npy file, and what that means for your own voice](https://myvoiceclones.com/articles/megatts3-voice-cloning/)
 - [NeuTTS Air voice cloning: a voice from 3 seconds on a normal CPU, and its 30 second limit](https://myvoiceclones.com/articles/neutts-air-voice-cloning/)
+- [Applio voice cloning: a free voice changer, and why its text to speech goes online](https://myvoiceclones.com/articles/applio-voice-cloning/)
 
 ## Who made it
 Inam Ul Haq. Automation and data engineer, and a transmission planning engineer by trade. He builds
