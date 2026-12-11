@@ -91,6 +91,7 @@
 - [NeuTTS Air voice cloning: a voice from 3 seconds on a normal CPU, and its 30 second limit](https://myvoiceclones.com/articles/neutts-air-voice-cloning/)
 - [Applio voice cloning: a free voice changer, and why its text to speech goes online](https://myvoiceclones.com/articles/applio-voice-cloning/)
 - [Seed-VC voice cloning: a zero-shot voice changer, and what it cannot do](https://myvoiceclones.com/articles/seed-vc-voice-cloning/)
+- [Chatterbox Multilingual V3 voice cloning: 23 languages, but pip still gives you V2](https://myvoiceclones.com/articles/chatterbox-multilingual-v3-voice-cloning/)
 
 ## Who made it
 Inam Ul Haq. Automation and data engineer, and a transmission planning engineer by trade. He builds
